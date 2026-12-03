@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization</h2>
+<p class="paper-meta">Yangchengyu Zhou, Yuhang Zhou, Lisha Ji, Zhiping Wu et al. &middot; 2026 &middot; <span class="rec-badge">arXiv</span> &middot; <a href="https://arxiv.org/abs/2612.04275" target="_blank" rel="noopener">arXiv:2612.04275</a></p>
+<h3>Why recommended</h3>
+<p>Very recent in your research areas.</p>
+<h3>Abstract</h3>
+<p>Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
