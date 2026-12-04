@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking</h2>
+<p class="paper-meta">Cillian Vickers-Hayes, Hannah McAleese, Hazel Murray &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.06234" target="_blank" rel="noopener">arXiv:2612.06234</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured searches from O(N) to O(sqrt(N)), but does this reduction translate directly into faster password-cracking times? Using Grover's algorithm for password guessing requires the implementation and repeated execution of the password-verification function as a reversible, fault-tolerant quantum circuit. This paper analyses the computational and hardware costs that are often overlooked when evaluating the impact Grover's algorithm has on password security. We review published resource estimates for SHA-256 and related primitives, showing that, due to differences in circuit scope, the reporting of gate and depth metrics, and varying optimisation assumptions, direct comparison is not possible. This paper presents a fault-tolerant resource model used to cost each Grover iteration in physical qubits and wall-clock attack time. Under the hardware assumptions and circuit implementations considered, the earliest crossover at which a Grover-based attack outperforms a single classical GPU occurs at a uniform search-space size of 59.5 bits. For a uniform search space of 2^20 candidates, the expected classical brute-force search time on a single GPU is between 8.7 x 10^5 and 5.6 x 10^7 times shorter than the modelled full-depth Grover runtimes. Applying our model to published query estimates for non-uniform password distributions does not overturn the classical runtime advantage in the scenarios considered. These findings demonstrate that Grover's theoretical reduction in search complexity does not necessarily translate into a practical advantage for password cracking, particularly at search-space sizes relevant to human-chosen passwords.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
