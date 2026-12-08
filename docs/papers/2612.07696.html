@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Short Signature-Free Transactions in Byzantine Consensus — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Short Signature-Free Transactions in Byzantine Consensus</h2>
+<p class="paper-meta">Patrick O'Grady, Guru-Vamsi Policharla &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.07696" target="_blank" rel="noopener">arXiv:2612.07696</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>User signatures on transactions dominate the bandwidth of a post-quantum blockchain, as standardized signature schemes are over $10\times$ larger than their elliptic-curve counterparts. We revisit an idea that dates back to PBFT, in which a user shares a symmetric key with every validator and authenticates a transaction with one message authentication code (MAC) per validator. We make two observations. First, each validator verifies only its own MAC, so the proposer can send each validator that one MAC instead of broadcasting all of them. Second, we show that by carefully designing the underlying consensus protocol, it is possible to securely truncate each MAC to just a few bits. Together, these observations reduce the data each validator receives per transaction from a post-quantum signature to a few-bit tag, which is far shorter than even an elliptic-curve signature. We integrate this idea into Simplex (Chan-Pass TCC '23), for $n \geq 5f+1$, without introducing any additional rounds of communication.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
