@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models</h2>
+<p class="paper-meta">Zequn Chen, Jingfen Zhang, Siyuan Huang, Hongcheng Wang &middot; 2026 &middot; <span class="rec-badge fame">Conference · CVPR</span> &middot; <a href="https://arxiv.org/abs/2612.17785" target="_blank" rel="noopener">arXiv:2612.17785</a></p>
+<h3>Why recommended</h3>
+<p>A top-conference paper (CVPR) — highly cited and close to your interests.</p>
+<h3>Abstract</h3>
+<p>Fine-tuning vision-language models (VLMs) with low-rank adaptation (LoRA) can reinforce memorized training associations, causing predictions to rely on previously observed training content rather than current visual evidence. Repeated training images of the same identity, captured from different angles and backgrounds, can reinforce associations between stable templates and fixed record values. On unseen images, the models may then recall those training values rather than read the current visual evidence. Under weak visual evidence, this memorization is more severe, producing reading errors and potentially disclosing another record's private data. We introduce Routed Evidence-grounded ADaptation (READ), an evidence-grounding framework with two complementary stages. During adaptation, READ combines scaled supervised fine-tuning (SFT) adapters with counterfactual images that preserve document image format while changing selected field values and their corresponding labels. This weakens template-value associations and encourages outputs based on current evidence, rather than memorized training records. At inference, a learned risk router selectively acquires additional evidence from images, using agreement among diverse evidence sources to accept, correct, or abstain. For record extraction, READ raises unseen-template macro accuracy to 0.802 at 1.28% memorization on MIDV and 0.923 at 0.52% on DocXPand. Gains hold across four 4B backbone families and model sizes from 0.8B to 9B. READ Pareto-dominates four recent unlearning baselines in all eight dataset-backbone comparisons and improves both memorization and accuracy on the cross-task MLLMU-Bench evaluation.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
