@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeltaLoop: Controlling Residual Writes in Looped Transformers — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>DeltaLoop: Controlling Residual Writes in Looped Transformers</h2>
+<p class="paper-meta">Yunkai Chai, Jiasong Han, Tong Zhu, Dehong Zheng et al. &middot; 2026 &middot; <span class="rec-badge">arXiv</span> &middot; <a href="https://arxiv.org/abs/2612.22671" target="_blank" rel="noopener">arXiv:2612.22671</a></p>
+<h3>Why recommended</h3>
+<p>Very recent in your research areas.</p>
+<h3>Abstract</h3>
+<p>Looped Transformers increase effective depth without adding parameters by reusing the same layers across multiple passes over a shared residual stream. Recent residual designs allow layers to selectively read earlier representations, yet leave the direction and magnitude of the updates they write unconstrained. Under weight sharing, we find that repeated passes through the same attention layers produce highly aligned updates. When combined with selective residual routing, these updates exhibit severe norm spikes and directional collapse across unrelated inputs. To address this, we introduce DeltaLoop, a looped Transformer that pairs single-stream depth routing with lightweight write control ($&lt;0.1\%$ extra parameters). Before each shared output projection, it normalizes the attention context, softly erases overlap with the previous pass, and applies a bounded gate conditioned on per-head norms. Across IsoFLOPs scaling experiments, DeltaLoop consistently outperforms standard looped and multi-stream residual baselines, matches a $1.5\times$-compute standard looped model, and improves downstream accuracy. Its write control also benefits standard additive loops on its own and extends DeltaLoop reliably to deeper loops and block-level routing.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
