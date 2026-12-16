@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents</h2>
+<p class="paper-meta">Harsh Vishwakarma, KN Ajay Shastri, Pranoy Panda, Ankush Agarwal et al. &middot; 2026 &middot; <span class="rec-badge fame">Conference · NeurIPS</span> &middot; <a href="https://arxiv.org/abs/2612.23819" target="_blank" rel="noopener">arXiv:2612.23819</a></p>
+<h3>Why recommended</h3>
+<p>A top-conference paper (NeurIPS) — highly cited and close to your interests.</p>
+<h3>Abstract</h3>
+<p>Enterprise applications are often closed source, leaving their internal business logic inaccessible. This creates a challenge for LLM-based agents which must learn to interact with them to perform application-specific tasks. Learning directly on live enterprise applications requires repeated trial-and-error that is generally restricted, while training on generic synthesized environments may not transfer to a specific application: in our experiments, it raises Qwen3-8B's execution accuracy only from 0.31 to 0.34. Fortunately, information describing enterprise dynamics often already exists in user manuals, which describe the application's workflows, i.e., the ordered sequences of user actions required to complete a task (e.g., submitting and approving a leave request). The challenge is converting these natural language descriptions and app screenshots, spread across many pages, into a form agents can both consult and interact with. We introduce Enterprise Emulation System (EES), a framework that reconstructs enterprise dynamics from user manuals into a simulated replica of the actual environment. EES produces a System Functional Graph (SFG), which links each documented workflow to the API operations and data entities that realize it, and an executable environment, a runnable application with a seeded database whose APIs are exposed as agent-callable tools. We evaluate EES in a controlled setting on publicly documented EnterpriseArena applications, where EES has no access to the underlying implementations. We measure execution accuracy, the fraction of tasks an agent completes correctly, as judged against ground-truth trajectories. For Qwen3-8B, providing the relevant parts of the SFG as context at inference improves execution accuracy from 0.31 to 0.34 (10% relative), while training on the EES executable environment followed by SFG-guided inference raises it to 0.47 (52% over base).</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
