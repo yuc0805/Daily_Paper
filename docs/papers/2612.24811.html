@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning as You Compress: Neural Lossless Video Coding with Little or No Pretraining — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Learning as You Compress: Neural Lossless Video Coding with Little or No Pretraining</h2>
+<p class="paper-meta">Kimiyasu Morikawa &middot; 2026 &middot; <span class="rec-badge">arXiv</span> &middot; <a href="https://arxiv.org/abs/2612.24811" target="_blank" rel="noopener">arXiv:2612.24811</a></p>
+<h3>Why recommended</h3>
+<p>Very recent in your research areas.</p>
+<h3>Abstract</h3>
+<p>Learned lossless video coders use a probability model that is trained once and then frozen, so they lose efficiency when the video differs from the training data. We study a simple alternative. The encoder and the decoder keep training the same pixel-domain model on the frames they have already coded, so no weights are sent or stored. The model is a small multilayer perceptron with 1.03 million parameters. On 13 full-resolution 1080p sequences, online adaptation makes the output smaller than the frozen model on every sequence. The average size falls by 7.1% on the seven UVG sequences and by 14.3% on six animation and game sequences. The adapted model is smaller than FFV1 on all 13 sequences, and on UVG it comes within 0.23 points of a published frozen model that is 29 times larger. Pretraining turns out to be optional. Started from random weights, the per-frame code length drops below that of the frozen pretrained model at frame 4 on camera content and at frame 13 on animation and game content. Real bitstreams decode bit-exactly on the encoding machine but not on a different CPU, so this paper is a measurement study, not a deployable codec.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>

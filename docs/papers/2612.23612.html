@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeciDB: In-Database Processing of Decision Queries — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>DeciDB: In-Database Processing of Decision Queries</h2>
+<p class="paper-meta">Anh L. Mai, Filip Milisov, Hatim Rehmanjee, Azza Abouzied et al. &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.23612" target="_blank" rel="noopener">arXiv:2612.23612</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>We present DeciDB, a database system with built-in constrained optimization capability, and its SQL extension, DeciQL. The DeciQL language allows specification of a wide variety of optimization problems arising both in decision support settings, such as emergency response, and in common data management tasks such as data cleaning. In DeciDB, decision variables are treated as first-class relational values, which lets queries express multiple independently-typed decisions together with constraints and objectives over data-defined groups and sequences. Queries compose constrained optimization with relational operators and feed solved results into subsequent SQL processing. This language design generalizes our prior work on package queries and yields optimization queries that are significantly more concise than other language attempts. DeciDB's query engine, implemented over DuckDB, optimizes relational computation and mathematical program (MP) processing together. For supported problem classes, relational rewrites compute optimal assignments using relational operations alone, avoiding MP construction and solving. Otherwise, the engine automatically generates the underlying MP, sends it to a backend solver, and maps the solution back to an output relation. An adapter-based architecture lets DeciDB target multiple backend solvers and ensures that the generated MP leverages the chosen solver's capabilities. Finally, DeciDB provides novel support for explaining optimization-query outcomes and suggesting repairs if needed. Thus, our initial DeciDB prototype is an important step towards democratizing prescriptive analytics and providing a uniform framework for a wide range of data management tasks.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
