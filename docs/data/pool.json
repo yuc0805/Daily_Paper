@@ -1,125 +1,20 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "papers": [
     {
-      "zotero_key": "2612.29384",
-      "title": "Self-Induced Livelock in LLM Agent Harnesses",
-      "authors": "Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu",
-      "year": 2026,
-      "what": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another comp",
-      "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that discards a different file. We replaced the model with a script that reads missing files and acts as soon as they are present. We call a cycle that traps even this script a self-induced livelock. Our analysis shows when a summary's list of completed steps leaves too little space for the next step. From harness code and request sizes measured in a calibration run, we predicted which settings would let the script finish. Predictions registered before testing new file counts or sizes matched 60 of 62 outcomes. We reproduced loops in six released harnesses at selected settings. Four kept looping until our timers expired (180 seconds in the pi harness). The other two hit limits on agent steps or retries after oversized requests. In one run the Hermes harness sent 132 million input tokens (word fragments) without a result. Our monitor looks for new text from unseen tool calls or writes with a new combination of tool and arguments. On held-out settings it stopped all 48 scripted loops. It let all 48 control runs finish. It forwarded 86.8% to 99.8% fewer tokens on loops than unguarded runs. Separately, we varied the size at which pi compacts. The reference was pi's size estimate after the script's last read. GPT-5-mini looped until stopped in 11 of 40 runs below that reference and none of 40 above it. Across 20 harnesses, a language model classified 2,452 of 6,011 issue reports as loop-related. Their share of all issues more than doubled from 2025Q1 to 2026Q3. After each of 46 changes to loop limits with at least three weeks of follow-up, users reported the targeted loop type.",
-      "area_label": "Llm",
-      "area_slug": "llm",
+      "zotero_key": "2310.00426",
+      "title": "PixArt-$α$: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
+      "authors": "Chen, Junsong, Yu, Jincheng, Chongjian Ge, Lewei Yao et al.",
+      "year": 2024,
+      "what": "[Conference] The most advanced text-to-image (T2I) models require significant training costs (e.g., millions of GPU hours), seriously hindering the fundamental innovation for the AIGC community while increasing CO2 emissions. This paper introduces PIXART-$α$, a Transformer-based T2I diffusion",
+      "summary": "The most advanced text-to-image (T2I) models require significant training costs (e.g., millions of GPU hours), seriously hindering the fundamental innovation for the AIGC community while increasing CO2 emissions. This paper introduces PIXART-$α$, a Transformer-based T2I diffusion model whose image generation quality is competitive with state-of-the-art image generators (e.g., Imagen, SDXL, and even Midjourney), reaching near-commercial application standards. Additionally, it supports high-resolution image synthesis up to 1024px resolution with low training cost, as shown in Figure 1 and 2. To achieve this goal, three core designs are proposed: (1) Training strategy decomposition: We devise three distinct training steps that separately optimize pixel dependency, text-image alignment, and image aesthetic quality; (2) Efficient T2I Transformer: We incorporate cross-attention modules into Diffusion Transformer (DiT) to inject text conditions and streamline the computation-intensive class-condition branch; (3) High-informative data: We emphasize the significance of concept density in text-image pairs and leverage a large Vision-Language model to auto-label dense pseudo-captions to assist text-image alignment learning. As a result, PIXART-$α$'s training speed markedly surpasses existing large-scale T2I models, e.g., PIXART-$α$ only takes 10.8% of Stable Diffusion v1.5's training time (675 vs. 6,250 A100 GPU days), saving nearly \\$300,000 (\\$26,000 vs. \\$320,000) and reducing 90% CO2 emissions. Moreover, compared with a larger SOTA model, RAPHAEL, our training cost is merely 1%. Extensive experiments demonstrate that PIXART-$α$ excels in image quality, artistry, and semantic control. We hope PIXART-$α$ will provide new insights to the AIGC community and startups to accelerate building their own high-quality yet low-cost generative models from scratch.",
+      "area_label": "Generative Cv",
+      "area_slug": "generative-cv",
       "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29415",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
-      "year": 2026,
-      "what": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds ",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
-      "area_label": "Audio",
-      "area_slug": "audio",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29399",
-      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-      "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
-      "year": 2026,
-      "what": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and t",
-      "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length and style. The ratio of the accuracy drop to the control's accuracy above chance has reference points at 0 and 1 and needs no baseline. Replay validity requires this replay to reproduce the model's answer. Intervention validity requires the perturbation to lower an evaluator's answer recovery. Both criteria apply to any teacher-forced intervention. Across 15 models and 9 benchmarks at a 128-token answer budget, 30/135 pairs fail replay validity and 26 more fail intervention validity. At a 4,096-token budget, we decode 22 of the failing pairs a second time. All 22 pass replay validity. So the criterion detected an answer budget that was too small. Under the small budget, the truncation baseline is negative on 6 of the failing pairs. On the pairs that fail intervention validity, the perturbation changed the recoverable answer on 28% of the checked items per pair, with an effect of 0.605 on these items. On pairs that pass both criteria, the share was 55% and the effect was 0.746. In a test on 16 such pairs of 4 models, removing the answer statements from the chains reduced the clinical estimates by 45%. At the cost of one teacher-forced condition and 3 evaluator calls per checked item, a study can establish that its numbers are interpretable before using them.",
-      "area_label": "Reasoning",
-      "area_slug": "reasoning",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29372",
-      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-      "authors": "Jun Yang",
-      "year": 2026,
-      "what": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their waterma",
-      "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model. Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $α=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B.",
-      "area_label": "Time Series",
-      "area_slug": "time-series",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29395",
-      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
-      "authors": "Sebastian Benthall",
-      "year": 2026,
-      "what": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under",
-      "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. We model the system, its user, and its environment as a structural causal model and define loyalty and care as properties of interventional distributions on the model. Our analysis shows what a verifier must know to identify these properties. We show that observations of the deployed system are not enough, even with unlimited data, and that a user's own observations are insufficient. When there is a lack of overlap in realized variables under alternate deployments, additional knowledge about harness or world mechanisms is needed for verification. We illustrate the results with a chatbot that fails a user in crisis and a harness that inserts advertising into an otherwise loyal model's recommendations.",
-      "area_label": "Agent",
-      "area_slug": "agent",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29424",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong et al.",
-      "year": 2026,
-      "what": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.",
-      "area_label": "Time Series",
-      "area_slug": "time-series",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29413",
-      "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
-      "authors": "Yiming Huang, Wojciech Zielonka, Siwei Zhang, Alexander Richard et al.",
-      "year": 2026,
-      "what": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that soc",
-      "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact, socially expressive motion space without jointly synthesizing every person's full-body motion. We introduce CrowdDirector, a hierarchical generative framework that separates global social coordination from local body motion. In the first stage, SocialDiT, a social diffusion transformer, alternates temporal and social attention to jointly generate compact root, head, and wrist trajectories for all people, capturing spatial relationships and coarse body activities. It supports individual and scene descriptions for semantic guidance, and incorporates relational commands specifying proximity, gaze, and relative orientation into social attention for explicit group control. To bridge global coordination and local motion synthesis, we extract contextual social latents from SocialDiT that complement the explicit trajectories. Together, these trajectories and latents guide BodyDiT, a shared motion prior that generates expressive full-body motion independently for each person. Experiments on Embody3D demonstrate that CrowdDirector achieves state-of-the-art performance in text-to-motion generation, motion forecasting, and relational control, while scaling to larger crowds and achieving 24.4 FPS for 32-person scenes on a single NVIDIA A100.",
-      "area_label": "Time Series",
-      "area_slug": "time-series",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.29442",
-      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-      "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li et al.",
-      "year": 2026,
-      "what": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic ",
-      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two tasks separate replication from imagination. Video-to-code (V2C) provides a front-camera video, while image-and-text-to-code (IT2C) provides the first frame, a detailed description, and the future ego trajectory. Each agent builds its scene from scratch and is scored by time-windowed fidelity rubrics, bird's-eye-view plausibility rubrics, and reference measures of geometry, appearance, and V2C ego trajectory. Across 15 frontier agents, fidelity rubric pass rates peak at 59.4% in V2C and 71.0% in IT2C, and plausibility at 40.0% and 53.7%. Metric 3D understanding and whole-scene consistency emerge as key bottlenecks for current foundation models. Closed-loop policy tests and fine-tuning further show that edited scenes can serve as controllable testbeds and targeted training data for driving policies. We hope DriveMirror will foster coding agents capable of rebuilding the physical world as executable scenes.",
-      "area_label": "Agent",
-      "area_slug": "agent",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
+      "rec_type": "conference",
+      "venue": "ICLR",
+      "tier": 1,
+      "citations": 1253
     },
     {
       "zotero_key": "2406.13352",
@@ -134,7 +29,7 @@
       "rec_type": "conference",
       "venue": "NeurIPS",
       "tier": 1,
-      "citations": 1928
+      "citations": 1949
     },
     {
       "zotero_key": "2503.13657",
@@ -149,7 +44,7 @@
       "rec_type": "conference",
       "venue": "NeurIPS",
       "tier": 1,
-      "citations": 1632
+      "citations": 1643
     },
     {
       "zotero_key": "2408.06072",
@@ -164,7 +59,7 @@
       "rec_type": "conference",
       "venue": "ICLR",
       "tier": 1,
-      "citations": 3183
+      "citations": 3196
     },
     {
       "zotero_key": "2408.08435",
@@ -179,7 +74,7 @@
       "rec_type": "conference",
       "venue": "ICLR",
       "tier": 1,
-      "citations": 1058
+      "citations": 1070
     },
     {
       "zotero_key": "2309.15817",
@@ -194,22 +89,7 @@
       "rec_type": "conference",
       "venue": "ICLR",
       "tier": 1,
-      "citations": 1097
-    },
-    {
-      "zotero_key": "2312.06607",
-      "title": "A Diffusion-Based Framework for Multi-Class Anomaly Detection",
-      "authors": "Haoyang He, Jiangning Zhang, Hongxu Chen, Xuhai Chen et al.",
-      "year": 2024,
-      "what": "[Conference] Reconstruction-based approaches have achieved remarkable outcomes in anomaly detection. The exceptional image reconstruction capabilities of recently popular diffusion models have sparked research efforts to utilize them for enhanced reconstruction of anomalous images. Nonetheles",
-      "summary": "Reconstruction-based approaches have achieved remarkable outcomes in anomaly detection. The exceptional image reconstruction capabilities of recently popular diffusion models have sparked research efforts to utilize them for enhanced reconstruction of anomalous images. Nonetheless, these methods might face challenges related to the preservation of image categories and pixel-wise structural integrity in the more practical multi-class setting. To solve the above problems, we propose a Difusion-based Anomaly Detection (DiAD) framework for multi-class anomaly detection, which consists of a pixel-space autoencoder, a latent-space Semantic-Guided (SG) network with a connection to the stable diffusion’s denoising network, and a feature-space pre-trained feature extractor. Firstly, The SG network is proposed for reconstructing anomalous regions while preserving the original image’s semantic information. Secondly, we introduce Spatial-aware Feature Fusion (SFF) block to maximize reconstruction accuracy when dealing with extensively reconstructed areas. Thirdly, the input and reconstructed images are processed by a pre-trained feature extractor to generate anomaly maps based on features extracted at different scales. Experiments on MVTec-AD and VisA datasets demonstrate the effectiveness of our approach which surpasses the state-of-the-art methods, e.g., achieving 96.8/52.6 and 97.2/99.0 (AUROC/AP) for localization and detection respectively on multi-class MVTec-AD dataset. Code will be available at https://lewandofskee.github.io/projects/diad.",
-      "area_label": "Computer Vision",
-      "area_slug": "computer-vision",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "AAAI",
-      "tier": 1,
-      "citations": 413
+      "citations": 1104
     },
     {
       "zotero_key": "2312.06741",
@@ -224,7 +104,7 @@
       "rec_type": "conference",
       "venue": "CVPR",
       "tier": 1,
-      "citations": 1108
+      "citations": 1111
     },
     {
       "zotero_key": "2309.16653",
@@ -239,31 +119,7 @@
       "rec_type": "conference",
       "venue": "ICLR",
       "tier": 1,
-      "citations": 1248
-    },
-    {
-      "zotero_key": "2612.28124",
-      "title": "Markov Perturbed Utility Route Choice",
-      "authors": "Sam Dulin, Mogens Fosgerau, Marco Nie, Thomas Kjær Rasmussen et al.",
-      "year": 2026,
-      "what": "[Explore] The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, wh",
-      "summary": "The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
-      "area_label": "econ.EM",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
-    },
-    {
-      "zotero_key": "2612.28545",
-      "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
-      "authors": "Victor Chernozhukov, Chengchun Shi",
-      "year": 2026,
-      "what": "[Explore] Smooth nonlinear functionals of conditional expectations arise throughout empirical economics, including treatment-effect dispersion, proxy-means poverty targeting, consumer welfare, and equilibrium markups. First-order debiased machine learning (see, e.g., Chernozhukov et al., 2",
-      "summary": "Smooth nonlinear functionals of conditional expectations arise throughout empirical economics, including treatment-effect dispersion, proxy-means poverty targeting, consumer welfare, and equilibrium markups. First-order debiased machine learning (see, e.g., Chernozhukov et al., 2018, and prior references discussed therein) removes linear regularization bias but leaves quadratic and higher-order curvature bias unaddressed when first-stage regressions converge slowly. This companion guide translates the higher-order deep debiasing methods of Chernozhukov and Shi (2026) into fast algorithms that scale linearly in sample size and evaluates them across four microeconometric datasets and data-calibrated simulations. Specifically, we study third-order U-statistic debiasing (DDML-U3), paired with exact delete-one jackknife standard errors and sensitivity intervals under explicit bias bounds, alongside Jensen-debiased leave-one-out updates (DDML-JLOO). In the 1991 SIPP 401(k) data, the estimated standard deviation of the effect of eligibility on the probability of holding more than $25,000 in net financial assets rises from 2.11 percentage points with first-order DML to 5.85 with DDML-U3. In simulations calibrated to inverse-hyperbolic-sine transformed wealth, DDML-U3 reduces the RMSE of estimated effect dispersion by 44%. In the 1995 UK Family Expenditure Survey, stabilized DDML-JLOO estimates that seven budget shares and an indicator for children explain 30.8% of poverty entropy, compared with 22.9% for DML, and lowers calibrated RMSE by 55%. Applications to 2001 US gasoline demand and Berry-Levinsohn-Pakes automobile demand illustrate low-curvature welfare benchmarks and structural demand indices.",
-      "area_label": "econ.EM",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
+      "citations": 1249
     },
     {
       "zotero_key": "2612.28355",
@@ -278,18 +134,6 @@
       "rec_type": "explore"
     },
     {
-      "zotero_key": "2612.29127",
-      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-      "authors": "Samuel Thio, David Tang, Gordon Forbes, James Roberts et al.",
-      "year": 2026,
-      "what": "[Explore] Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counte",
-      "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution.",
-      "area_label": "cs.HC",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
-    },
-    {
       "zotero_key": "2612.28195",
       "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
       "authors": "Joshua Z. Stadlan",
@@ -297,18 +141,6 @@
       "what": "[Explore] Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents o",
       "summary": "Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents on a shared platform. These rule-based models show how simple information asymmetries and agent team selection rules can produce beliefs (subjective probabilities) and behaviors that are analogous to common beliefs and behaviors in religion. In the first, selective disclosure of random outages on a shared incident board boosts the belief of a substantial minority that an unseen supervisor punishes free-riding, and the belief becomes self-protecting. In the second, a rule about how agent teams are deployed makes an individually costly agent habit spread across generations of agents. In the third model, selective records can lead a newcomer to spare believers and steal from nonbelievers because it infers a greater risk of punishment for stealing from believers. Given these examples of candidate mechanisms, we sketch what it would look like to study AI agent religion-like behavior as a complex systems research agenda that can draw hypotheses from the behavioral and social sciences of religion without assuming human cognition and behavior in AI agents.",
       "area_label": "physics.soc-ph",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
-    },
-    {
-      "zotero_key": "2612.28523",
-      "title": "Higher-Order Deep Debiasing for Nonlinear Functionals of Regression",
-      "authors": "Victor Chernozhukov, Chengchun Shi",
-      "year": 2026,
-      "what": "[Explore] Smooth nonlinear functionals of conditional expectations arise in many statistical and econometric problems, including treatment-effect heterogeneity, McFadden consumer welfare, Shannon entropy, and smoothed optimal policy values. First-order Neyman-orthogonal scores remove first",
-      "summary": "Smooth nonlinear functionals of conditional expectations arise in many statistical and econometric problems, including treatment-effect heterogeneity, McFadden consumer welfare, Shannon entropy, and smoothed optimal policy values. First-order Neyman-orthogonal scores remove first-order regularization bias in semiparametric two-step estimation using machine learning, but generally leave a quadratic remainder that can dominate sampling variation when the first-stage regression converges more slowly than n^{-1/4}. This paper develops general m-th order deep debiasing U-statistic estimators (DDML-U) for smooth nonlinear functionals, with particular emphasis on a third-order construction (DDML-U3) that cancels the leading quadratic and cubic regression terms under exact working-space reproduction. Rather than projecting onto high-dimensional series bases, we project first-stage residuals onto a low-dimensional nonparametrically learned working space, with computation linear in sample size at fixed rank and explicit variance bounds under leverage and moment conditions. We also develop a Jensen-debiased leave-one-out estimator (DDML-JLOO), derive fast delete-one jackknife standard errors and one-sided sensitivity intervals under imperfect debiasing, and extend the methodology to nonlinear generalized method of moments.",
-      "area_label": "econ.EM",
       "area_slug": "explore",
       "builds_on": "",
       "rec_type": "explore"
@@ -392,18 +224,6 @@
       "year": 2026,
       "what": "[Explore] While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference",
       "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
-      "area_label": "cs.RO",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
-    },
-    {
-      "zotero_key": "2612.29351",
-      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
-      "authors": "Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang et al.",
-      "year": 2026,
-      "what": "[Explore] Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinema",
-      "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors. Building on this pipeline, we introduce EgoCraft, a vision-language-action (VLA) model pre-trained on over 100,000 hours of egocentric human videos. A unified architecture is designed to enable joint, end-to-end learning of visual dynamics, language grounding, and manipulation from these heterogeneous data sources. Then, we perform extensive simulation and real-world evaluations, covering zero-shot transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, demonstrating the effectiveness of our approach. Moreover, detailed ablation studies are conducted to further evaluate the contributions of visual prediction and embodied grounding, as well as the effects of action supervision quality and representation granularity. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data.",
       "area_label": "cs.RO",
       "area_slug": "explore",
       "builds_on": "",
