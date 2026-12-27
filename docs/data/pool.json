@@ -1,66 +1,6 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "papers": [
-    {
-      "zotero_key": "2612.41318",
-      "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
-      "authors": "Gramsci Li, Heng Xu, Lele Yang, Zhu Meng et al.",
-      "year": 2026,
-      "what": "A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set. We exploit this difference in the Progressively Compensated Linear Indexer (PCLI). A linear scan uses activation rates from completed query blocks. The variant PCLI$^\\",
-      "summary": "A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set. We exploit this difference in the Progressively Compensated Linear Indexer (PCLI). A linear scan uses activation rates from completed query blocks. The variant PCLI$^\\dagger$ restores nonlinear responses on successively smaller pools, prioritizing heads whose residuals varied most across keys in the preceding block. On 24 held-out LongBench v2 contexts with GLM-5.3, PCLI$^\\dagger$ lowers mean relative attention output error from 0.162% to 0.035% at the same estimated scoring budget as direct reranking. Freezing the first head order gives 0.036% error. These results suggest that a small subset of heads can guide pruning even when final selection still requires all heads.",
-      "area_label": "Moe",
-      "area_slug": "moe",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie et al.",
-      "year": 2026,
-      "what": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-      "area_label": "Llm",
-      "area_slug": "llm",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan et al.",
-      "year": 2026,
-      "what": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agen",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
-      "area_label": "Llm",
-      "area_slug": "llm",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
-    {
-      "zotero_key": "2612.41338",
-      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
-      "authors": "Mingzhi Zhang, Weijian Luo, Tianyang Hu, Jun S. Liu",
-      "year": 2026,
-      "what": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incomp",
-      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies. When the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy. Blind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
-      "area_label": "Generative Cv",
-      "area_slug": "generative-cv",
-      "builds_on": "",
-      "rec_type": "for-you",
-      "venue": "",
-      "tier": 0,
-      "citations": 0
-    },
     {
       "zotero_key": "2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
@@ -122,36 +62,6 @@
       "citations": 0
     },
     {
-      "zotero_key": "2408.06072",
-      "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
-      "authors": "Zhuoyi Yang, Jiayan Teng, Wendi Zheng, Ding, Ming et al.",
-      "year": 2025,
-      "what": "[Conference] We present CogVideoX, a large-scale text-to-video generation model based on diffusion transformer, which can generate 10-second continuous videos aligned with text prompt, with a frame rate of 16 fps and resolution of 768 * 1360 pixels. Previous video generation models often had ",
-      "summary": "We present CogVideoX, a large-scale text-to-video generation model based on diffusion transformer, which can generate 10-second continuous videos aligned with text prompt, with a frame rate of 16 fps and resolution of 768 * 1360 pixels. Previous video generation models often had limited movement and short durations, and is difficult to generate videos with coherent narratives based on text. We propose several designs to address these issues. First, we propose a 3D Variational Autoencoder (VAE) to compress videos along both spatial and temporal dimensions, to improve both compression rate and video fidelity. Second, to improve the text-video alignment, we propose an expert transformer with the expert adaptive LayerNorm to facilitate the deep fusion between the two modalities. Third, by employing a progressive training and multi-resolution frame pack technique, CogVideoX is adept at producing coherent, long-duration, different shape videos characterized by significant motions. In addition, we develop an effective text-video data processing pipeline that includes various data preprocessing strategies and a video captioning method, greatly contributing to the generation quality and semantic alignment. Results show that CogVideoX demonstrates state-of-the-art performance across both multiple machine metrics and human evaluations. The model weight of both 3D Causal VAE, Video caption model and CogVideoX are publicly available at https://github.com/THUDM/CogVideo.",
-      "area_label": "Time Series",
-      "area_slug": "time-series",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "ICLR",
-      "tier": 1,
-      "citations": 3265
-    },
-    {
-      "zotero_key": "2503.13657",
-      "title": "Why Do Multi-Agent LLM Systems Fail?",
-      "authors": "Mert Cemri, Melissa Pan, Shuyi Yang, Lakshya A Agrawal et al.",
-      "year": 2025,
-      "what": "[Conference] Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of f",
-      "summary": "Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (kappa = 0.88). This process identifies 14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification. To enable scalable annotation, we develop an LLM-as-a-Judge pipeline with high agreement with human annotations. We leverage MAST and MAST-Data to analyze failure patterns across models (GPT4, Claude 3, Qwen2.5, CodeLlama) and tasks (coding, math, general agent), demonstrating improvement headrooms from better MAS design. Our analysis provides insights revealing that identified failures require more sophisticated solutions, highlighting a clear roadmap for future research. We publicly release our comprehensive dataset (MAST-Data), the MAST, and our LLM annotator to facilitate widespread research and development in MAS.",
-      "area_label": "Llm",
-      "area_slug": "llm",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "NeurIPS",
-      "tier": 1,
-      "citations": 1731
-    },
-    {
       "zotero_key": "2408.08435",
       "title": "Automated Design of Agentic Systems",
       "authors": "Shengran Hu, Cong Lu, Jeff Clune",
@@ -164,22 +74,7 @@
       "rec_type": "conference",
       "venue": "ICLR",
       "tier": 1,
-      "citations": 1103
-    },
-    {
-      "zotero_key": "2306.02272",
-      "title": "OWQ: Outlier-Aware Weight Quantization for Efficient Fine-Tuning and Inference of Large Language Models",
-      "authors": "Changhun Lee, Jungyu Jin, Taesu Kim, Hyungjun Kim et al.",
-      "year": 2024,
-      "what": "[Conference] Large language models (LLMs) with hundreds of billions of parameters require powerful server-grade GPUs for inference, limiting their practical deployment. To address this challenge, we introduce the outlier-aware weight quantization (OWQ) method, which aims to minimize LLM's foo",
-      "summary": "Large language models (LLMs) with hundreds of billions of parameters require powerful server-grade GPUs for inference, limiting their practical deployment. To address this challenge, we introduce the outlier-aware weight quantization (OWQ) method, which aims to minimize LLM's footprint through low-precision representation. OWQ prioritizes a small subset of structured weights sensitive to quantization, storing them in high-precision, while applying highly tuned quantization to the remaining dense weights. This sensitivity-aware mixed-precision scheme reduces the quantization error notably, and extensive experiments demonstrate that 3.1-bit models using OWQ perform comparably to 4-bit models optimized by OPTQ. Furthermore, OWQ incorporates a parameter-efficient fine-tuning for task-specific adaptation, called weak column tuning (WCT), enabling accurate task-specific LLM adaptation with minimal memory overhead in the optimized format. OWQ represents a notable advancement in the flexibility, efficiency, and practicality of LLM optimization literature. The source code is available at https://github.com/xvyaward/owq.",
-      "area_label": "Llm",
-      "area_slug": "llm",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "AAAI",
-      "tier": 1,
-      "citations": 334
+      "citations": 1104
     },
     {
       "zotero_key": "2309.15817",
@@ -224,37 +119,7 @@
       "rec_type": "conference",
       "venue": "AAAI",
       "tier": 1,
-      "citations": 334
-    },
-    {
-      "zotero_key": "2312.17071",
-      "title": "SCTNet: Single-Branch CNN with Transformer Semantic Information for Real-Time Segmentation",
-      "authors": "Zhengze Xu, Dongyue Wu, Changqian Yu, Xiangxiang Chu et al.",
-      "year": 2024,
-      "what": "[Conference] Recent real-time semantic segmentation methods usually adopt an additional semantic branch to pursue rich long-range context. However, the additional branch incurs undesirable computational overhead and slows inference speed. To eliminate this dilemma, we propose SCTNet, a single",
-      "summary": "Recent real-time semantic segmentation methods usually adopt an additional semantic branch to pursue rich long-range context. However, the additional branch incurs undesirable computational overhead and slows inference speed. To eliminate this dilemma, we propose SCTNet, a single branch CNN with transformer semantic information for real-time segmentation. SCTNet enjoys the rich semantic representations of an inference-free semantic branch while retaining the high efficiency of lightweight single branch CNN. SCTNet utilizes a transformer as the training-only semantic branch considering its superb ability to extract long-range context. With the help of the proposed transformer-like CNN block CFBlock and the semantic information alignment module, SCTNet could capture the rich semantic information from the transformer branch in training. During the inference, only the single branch CNN needs to be deployed. We conduct extensive experiments on Cityscapes, ADE20K, and COCO-Stuff-10K, and the results show that our method achieves the new state-of-the-art performance. The code and model is available at https://github.com/xzz777/SCTNet.",
-      "area_label": "Computer Vision",
-      "area_slug": "computer-vision",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "AAAI",
-      "tier": 1,
-      "citations": 312
-    },
-    {
-      "zotero_key": "2311.17179",
-      "title": "SatCLIP: Global, General-Purpose Location Embeddings with Satellite Imagery",
-      "authors": "Konstantin Klemmer, Esther Rolf, Caleb Robinson, Lester W. Mackey et al.",
-      "year": 2025,
-      "what": "[Conference] Geographic information is essential for modeling tasks in fields ranging from ecology to epidemiology. However, extracting relevant location characteristics for a given task can be challenging, often requiring expensive data fusion or distillation from massive global imagery data",
-      "summary": "Geographic information is essential for modeling tasks in fields ranging from ecology to epidemiology. However, extracting relevant location characteristics for a given task can be challenging, often requiring expensive data fusion or distillation from massive global imagery datasets. To address this challenge, we introduce Satellite Contrastive Location-Image Pretraining (SatCLIP). This global, general-purpose geographic location encoder learns an implicit representation of locations by matching CNN and ViT inferred visual patterns of openly available satellite imagery with their geographic coordinates. The resulting SatCLIP location encoder efficiently summarizes the characteristics of any given location for convenient use in downstream tasks. In our experiments, we use SatCLIP embeddings to improve performance on nine diverse geospatial prediction tasks including temperature prediction, animal recognition, and population density estimation. Across tasks, SatCLIP consistently outperforms alternative location encoders and shows promise for improving geographic domain adaptation. These results demonstrate the potential of vision-location models to learn meaningful representations of our planet from the vast, varied, and largely untapped modalities of geospatial data.",
-      "area_label": "Self Supervised",
-      "area_slug": "self-supervised",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "AAAI",
-      "tier": 1,
-      "citations": 338
+      "citations": 335
     },
     {
       "zotero_key": "2312.06741",
@@ -269,22 +134,7 @@
       "rec_type": "conference",
       "venue": "CVPR",
       "tier": 1,
-      "citations": 1135
-    },
-    {
-      "zotero_key": "2308.08742",
-      "title": "PMET: Precise Model Editing in a Transformer",
-      "authors": "Xiaopeng Li, Shasha Li, Shezheng Song, Jing Yang et al.",
-      "year": 2024,
-      "what": "[Conference] Model editing techniques modify a minor proportion of knowledge in Large Language Models (LLMs) at a relatively low cost, which have demonstrated notable success. Existing methods assume Transformer Layer (TL) hidden states are values of key-value memories of the Feed-Forward Net",
-      "summary": "Model editing techniques modify a minor proportion of knowledge in Large Language Models (LLMs) at a relatively low cost, which have demonstrated notable success. Existing methods assume Transformer Layer (TL) hidden states are values of key-value memories of the Feed-Forward Network (FFN). They usually optimize the TL hidden states to memorize target knowledge and use it to update the weights of the FFN in LLMs. However, the information flow of TL hidden states comes from three parts: Multi-Head Self-Attention (MHSA), FFN, and residual connections. Existing methods neglect the fact that the TL hidden states contains information not specifically required for FFN. Consequently, the performance of model editing decreases. To achieve more precise model editing, we analyze hidden states of MHSA and FFN, finding that MHSA encodes certain general knowledge extraction patterns. This implies that MHSA weights do not require updating when new knowledge is introduced. Based on above findings, we introduce PMET, which simultaneously optimizes Transformer Component (TC, namely MHSA and FFN) hidden states, while only using the optimized TC hidden states of FFN to precisely update FFN weights. Our experiments demonstrate that PMET exhibits state-of-the-art performance on both the \\textsc{counterfact} and zsRE datasets. Our ablation experiments substantiate the effectiveness of our enhancements, further reinforcing the finding that the MHSA encodes certain general knowledge extraction patterns and indicating its storage of a small amount of factual knowledge. Our code is available at \\url{https://github.com/xpq-tech/PMET}.",
-      "area_label": "Llm",
-      "area_slug": "llm",
-      "builds_on": "",
-      "rec_type": "conference",
-      "venue": "AAAI",
-      "tier": 1,
-      "citations": 321
+      "citations": 1137
     },
     {
       "zotero_key": "2308.11339",
@@ -315,30 +165,6 @@
       "venue": "ICLR",
       "tier": 1,
       "citations": 1263
-    },
-    {
-      "zotero_key": "2612.40830",
-      "title": "ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts",
-      "authors": "Sizhe Cheng, Black Sun, Fengyan Lin, Zhilan Zhou et al.",
-      "year": 2026,
-      "what": "[Explore] Expository texts, such as manuals and agreements, are often difficult to comprehend due to complex concepts and procedures. While transforming them into comics reduces cognitive load, current generative AI outputs often suffer from misleading metaphors and misaligned information.",
-      "summary": "Expository texts, such as manuals and agreements, are often difficult to comprehend due to complex concepts and procedures. While transforming them into comics reduces cognitive load, current generative AI outputs often suffer from misleading metaphors and misaligned information. To address this, we formalize a design space that decouples what to explain from how to explain it, and present ExpoComic, a browser extension using a multi-agent approach to generate coherent, faithful explanatory comics. ExpoComic also preserves semantic links, enabling readers to trace visual elements back to the original sentences and request on-demand explanations. An expert evaluation shows that ExpoComic outperforms a direct-generation baseline in structural coherence and metaphor quality. A user study with 16 participants shows that ExpoComic's reading interface reduces workload on five of the six NASA-TLX subscales and improves quiz scores compared to a text-and-chat baseline.",
-      "area_label": "cs.HC",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
-    },
-    {
-      "zotero_key": "2612.41280",
-      "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
-      "authors": "Ravi Venugopal",
-      "year": 2026,
-      "what": "[Explore] AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a ",
-      "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a workspace for one business question allows, and enforces a per-principal budget of answers and records before any record moves. We define three terms for reasoning about the design: the Data Exposure Envelope, the Semantic Exposure Radius and the Architectural Security Dividend. We relate the design to prior work on access control, purpose-based access, controlled query evaluation and privacy budgets, and to the post-quantum migration timeline, where bounding what can be captured complements cryptographic protection. This is a systems paper with a prototype evaluation. A synthetic pilot of a reference prototype, not the production Aryx system, measures exposure under a replayed credential-theft attack, mediation latency, authorization errors and task utility, and the paper states its limits, including inference from released records. The author's company builds a reference implementation.",
-      "area_label": "cs.CR",
-      "area_slug": "explore",
-      "builds_on": "",
-      "rec_type": "explore"
     },
     {
       "zotero_key": "2612.40674",
