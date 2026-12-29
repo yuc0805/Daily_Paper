@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeanDB: Verifying Synthesized Query Engines With Lean — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>LeanDB: Verifying Synthesized Query Engines With Lean</h2>
+<p class="paper-meta">Alexandru Oltean, Mihail Stoian, Cristian Rusu, Andreas Kipf &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.44661" target="_blank" rel="noopener">arXiv:2612.44661</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>Recent work uses LLMs to synthesize query engines for SQL workloads, with substantial speedups over general-purpose query engines like DuckDB and Umbra. The question of their correctness with respect to a formal semantics of relational calculus has been less explored. We present ongoing work to formally verify the correctness of LLM-generated database query engines in Lean. We formalize a relational calculus as a first-order query language over finite domains and use its semantics as a declarative specification of SQL query behavior. Our generated engine code is written in Rust, and we make use of Aeneas to perform functional extraction of Rust into monadic Lean programs. By introducing an abstraction relation between Rust's representation of the database and first-order models, we are able to employ Aeneas' WP-style calculus to prove refinement between (i) the extracted Rust code and (ii) its first-order declarative spec. Preliminary results indicate that agentic tools make the automation of these Lean proofs feasible. The resulting pipeline amounts to a form of translation-validation of Rust: for the fragment of SQL that we target, we obtain Rust-level proofs of functional correctness, which further imply termination and panic freedom.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>

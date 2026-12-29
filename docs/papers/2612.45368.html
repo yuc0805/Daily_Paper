@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking</h2>
+<p class="paper-meta">Abishek Thirunavukkarasu, Quinn Burke, Aruna Jayasena &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.45368" target="_blank" rel="noopener">arXiv:2612.45368</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle. The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside. In this paper, we show how this ambiguity can, and in practice does, lead to security vulnerabilities in the TDISP lifecycle. We first observe that public TDISP implementations split lifecycle state and decisions across two firmware layers: a shared protocol core and a device-specific, often proprietary, layer. Building on this, we develop a formal model of the TDISP lifecycle and a tool that drives request sequences through both the model and unmodified firmware. Applying it to three public open-source implementations, we show that splitting state and decisions can lead a device to accept requests the lifecycle forbids, so that a VM admits a device on false evidence (a false accept). We find 8 false accepts across these implementations among 1.1 million request sequences, none detected by their existing tests. We conclude that splitting is not only insecure but unnecessary: the lifecycle depends on nothing specific to the hardware, so it can be kept entirely in the shared protocol core. More broadly, attestation tells a VM which firmware a device runs, but not whether that firmware enforces the lifecycle correctly; our tool enables vendors, certifiers, and platform operators to check whether device firmware enforces the lifecycle correctly.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>

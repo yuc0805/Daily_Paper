@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PartBound: Optimizing Shared Partitions for Cardinality Bounds — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>PartBound: Optimizing Shared Partitions for Cardinality Bounds</h2>
+<p class="paper-meta">Chaowei He, Fanxiang Meng, Yuanjun Liu, Weijie Shi et al. &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.45119" target="_blank" rel="noopener">arXiv:2612.45119</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>Degree sequences are widely used in pessimistic cardinality estimation. Sorted degree sequences capture skew but discard key identities. When frequent keys differ across relations, bounds based on these sequences can be loose. We introduce PartBound, a pessimistic cardinality estimator for multiway equijoins with selection predicates. PartBound partitions each join-key domain across relations and stores per-group summaries of filtered and unfiltered frequencies. It chooses partitions by minimizing two sources of slack in local join bounds: the misalignment of degree profiles and the use of group maxima for additional join columns. We characterize when these losses vanish, prove that optimal shared partitioning is NP-hard, and develop a greedy algorithm with a computable bound on its optimality gap. At query time, PartBound combines group summaries without accessing base relations. Experiments show that reassigning keys substantially changes bound tightness even when singleton keys and group sizes remain fixed. Across 16,296 join subplans, PartBound never underestimated, and its median estimate-to-truth ratio ranged from 1.08 to 1.37 across four workloads.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
