@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EPA: Extensible Post-Quantum Authorization — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>EPA: Extensible Post-Quantum Authorization</h2>
+<p class="paper-meta">Marco A. Marques, Marcos A. Simplicio, Fatih Turkmen &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.48789" target="_blank" rel="noopener">arXiv:2612.48789</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>Multi-agent workflows require agents to transfer restricted authority while preserving verifiable authorization across successive handoffs. In post-quantum settings, signatures and public keys can substantially increase the evidence accumulated by extensible authorization tokens. This paper presents Extensible Post-Quantum Authorization (EPA), a construction that separates reusable request authentication from hash-based one-time signatures for authorization extensions. Each holder can provision multiple continuation keys, each used once to authenticate a successor authorization bound to recipient-generated keys. Protected services can verify the complete authorization lineage offline, without contacting the issuer or preceding agents. We analyze continuation authenticity under explicit cryptographic and key-custody assumptions and integrate EPA into five existing Agent-to-Agent (A2A) applications. The evaluation compares four Leighton--Micali one-time signature (LM-OTS) profiles with reusable FN-DSA-512 and ML-DSA-65 continuation signatures in cryptographic benchmarks, and evaluates two of these profiles against the same baselines and post-quantum authorization-server reissuance (PQ-AS) in A2A workflows, including a two-hop topology. At eight extensions, LM-OTS N24/W8 and N32/W8 produce public tokens 79.8% and 71.8% smaller than ML-DSA-65, respectively, under the evaluated inline-key representation. PQ-AS achieves lower mean workflow latency in all five applications with a locally available authorization server. EPA instead carries cryptographic evidence of successive authorization transfers within the token, whereas PQ-AS requires separate records to reconstruct earlier transfers.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
