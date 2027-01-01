@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Which &quot;Post-Quantum&quot;? Measuring What Password Managers' Post-Quantum Claims Protect — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Which &quot;Post-Quantum&quot;? Measuring What Password Managers' Post-Quantum Claims Protect</h2>
+<p class="paper-meta">Animesh Shaw &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.50981" target="_blank" rel="noopener">arXiv:2612.50981</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>Password managers now advertise &quot;post-quantum&quot; protection, but a vault has many cryptographic surfaces and an announcement rarely says which one it covers. We define a benchmark for such claims and report a first baseline. The benchmark fixes what to measure: two passive capture sources (a recorder of traffic and a thief of the server's store), ten vault surfaces, a key-graph model that says what each source obtains once classical private keys can be computed from public keys, a coding rubric with evidence grades, and a vocabulary that names the surface a claim covers. A reference implementation re-runs it: a checker that tests the model's propositions and every pattern it relies on (26 tests, including 3,000 random graphs per proposition, and a fault-injection check), builds a key graph per product from the coded evidence, and generates the product lists and counts used in this paper; and a TLS probe. The December 2026 baseline covers 18 products. Hybrid key exchange is accepted by 27 of 28 probed endpoints of the coded products, often without any vendor claim. Private vault keys are reached through a classical public key in the designs of 1Password, Proton Pass, NordPass, Passbolt, Padloc and Apple (the NordPass entry rests on grade-C evidence), so a stolen store is exposed whatever the master password. Of seven products that keep private vaults on a server under symmetric keys only, five still document or implement such a path for recovery (two of them by inference). A post-quantum wrapping added beside a classical one protects nothing, and nothing done later protects data already captured.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mutable Chunk Layouts for Time-Series Backfill: An Experimental Study — Daily Paper</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="paper-page">
+<a href="../index.html" class="back-link">&larr; Back to Today's Papers</a>
+<h2>Mutable Chunk Layouts for Time-Series Backfill: An Experimental Study</h2>
+<p class="paper-meta">Franky Lam, Raymond Wong &middot; 2026 &middot; <span class="rec-badge explore">Explore</span> &middot; <a href="https://arxiv.org/abs/2612.49741" target="_blank" rel="noopener">arXiv:2612.49741</a></p>
+<h3>Why recommended</h3>
+<p>Picked for exploration — from another field, outside your usual research areas.</p>
+<h3>Abstract</h3>
+<p>We compare three mutable chunk layouts for out-of-order writes in Redis Time Series: packed arrays that shift samples, slotted arrays that shift compact identifiers, and rotated blocks that propagate displaced samples through circular lists. Under matched allocation policies and chunk budgets, rotation on Apple Silicon improves write throughput over packed storage by 45% and 78% on two ocean glider recoveries at 256 KiB; slotted storage is slightly faster. Diagnostics show 22-fold and 31-fold reductions in rotation's ordinary insertion movement, alongside additional copying during buffer growth. In a Citi Bike completion-order replay, 78% of writes arrive late but the median late insertion shifts only seven packed samples, and write throughput is similar across layouts. A targeted Linux/x86-64 replay preserves this contrast, with a 42% rotation gain on the second ocean recovery and comparable Citi Bike write rates. An Apple Silicon intervention attributes most of an apparent range-read advantage to iterator scratch allocation. Weather and market traces provide references against stock compressed Redis. A cost framework separates logical movement, metadata, growth, splitting and range access. The results show why late-arrival percentage alone is insufficient and how insertion depth and engine maintenance costs affect layout choice.</p>
+<p class="paper-note">Not in your library yet — tap 👍 on its card to add it, 👎 to pass.</p>
+</div>
+</body>
+</html>
